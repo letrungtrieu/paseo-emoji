@@ -1,0 +1,9 @@
+{
+  "id": "paseo-emoji",
+  "name": "Paseo Emoji",
+  "description": "Renders LaTeX special symbols and inline math expressions (such as $\\rightarrow$ and $\\leftarrow$) as readable Unicode in Paseo assistant replies.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.17.4"
+  }
+}
